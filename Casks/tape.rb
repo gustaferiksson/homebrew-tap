@@ -2,8 +2,8 @@ cask "tape" do
   # version + sha256 are bumped automatically by the release workflow in
   # github.com/gustaferiksson/tape on each tagged release. The placeholders
   # below are replaced on the first `git tag v… && git push`.
-  version "0.5.0"
-  sha256 "830fbf34ba78a6af9e16d179fa2216cdc822ea327ea1b6f562293114ea8dfe44"
+  version "0.5.1"
+  sha256 "a354922bac2d168a493f0cfc0aa78f3b814f7ad96f087f17772f036cbec12ed4"
 
   url "https://github.com/gustaferiksson/tape/releases/download/v#{version}/Tape-#{version}.zip"
   name "Tape"
