@@ -2,8 +2,8 @@ cask "rinse" do
   # version + sha256 are bumped automatically by the release workflow in
   # github.com/gustaferiksson/rinse on each tagged release. The placeholders
   # below are replaced on the first `git tag v… && git push`.
-  version "0.1.4"
-  sha256 "25a088555702ab71495ac918e83492a331f0261cb7009ed5b7d93d2d49f30dab"
+  version "0.2.0"
+  sha256 "2305b99582130cfd8ccf72226ac7c4ba65e739095d54ace08b71f68e8c3f86b6"
 
   url "https://github.com/gustaferiksson/rinse/releases/download/v#{version}/Rinse-#{version}.zip"
   name "Rinse"
