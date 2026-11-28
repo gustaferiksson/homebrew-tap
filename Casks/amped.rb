@@ -8,7 +8,7 @@ cask "amped" do
   url "https://github.com/gustaferiksson/amped/releases/download/v#{version}/Amped-#{version}.zip"
   name "Amped"
   desc "Menu bar app that keeps your Mac awake, even with the lid closed"
-  homepage "https://github.com/gustaferiksson/amped"
+  homepage "https://amped.gustaf.dev"
 
   depends_on macos: :tahoe
 

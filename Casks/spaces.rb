@@ -8,7 +8,7 @@ cask "spaces" do
   url "https://github.com/gustaferiksson/spaces/releases/download/v#{version}/Spaces-#{version}.zip"
   name "Spaces"
   desc "Menu bar app for instant Space switching and window snapping"
-  homepage "https://github.com/gustaferiksson/spaces"
+  homepage "https://spaces.gustaf.dev"
 
   auto_updates true
   depends_on macos: :golden_gate

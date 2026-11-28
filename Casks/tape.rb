@@ -8,7 +8,7 @@ cask "tape" do
   url "https://github.com/gustaferiksson/tape/releases/download/v#{version}/Tape-#{version}.zip"
   name "Tape"
   desc "Menu bar app that records system audio and your microphone"
-  homepage "https://github.com/gustaferiksson/tape"
+  homepage "https://tape.gustaf.dev"
 
   auto_updates true
   depends_on macos: :tahoe
