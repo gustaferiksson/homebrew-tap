@@ -8,7 +8,7 @@ cask "rinse" do
   url "https://github.com/gustaferiksson/rinse/releases/download/v#{version}/Rinse-#{version}.zip"
   name "Rinse"
   desc "Menu bar app that clears formatting from copied text"
-  homepage "https://github.com/gustaferiksson/rinse"
+  homepage "https://rinse.gustaf.dev"
 
   auto_updates true
   depends_on macos: :tahoe
