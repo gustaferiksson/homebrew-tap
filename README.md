@@ -86,3 +86,16 @@ brew install --cask gustaferiksson/tap/rinse
 
 The cask is updated automatically by the release workflow in the Rinse repo on
 every tagged release. Rinse also updates itself.
+
+## Haptic
+
+A menu bar app and `haptic` CLI that play haptics on the MX Master 4 (through
+Logi Options+) and the Force Touch trackpad, from triggers, Shortcuts or scripts.
+([source](https://github.com/gustaferiksson/haptic))
+
+```sh
+brew install --cask gustaferiksson/tap/haptic
+```
+
+The cask is updated automatically by the release workflow in the Haptic repo on
+every tagged release. Haptic also updates itself.
