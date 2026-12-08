@@ -2,8 +2,8 @@ cask "berth" do
   # version + sha256 are bumped automatically by the release workflow in
   # github.com/gustaferiksson/berth on each tagged release. The placeholders
   # below are replaced on the first `git tag v… && git push`.
-  version "0.1.369"
-  sha256 "8c3d51e6bca2f3e549dce646b1a98479b378dfad2b45d0aad05f1074cb7577df"
+  version "0.1.370"
+  sha256 "dc286f22e301e88653d5b12e85ff0805d9472a53479a575d649425bbec64315e"
 
   url "https://github.com/gustaferiksson/berth/releases/download/v#{version}/Berth-#{version}.zip"
   name "Berth"
