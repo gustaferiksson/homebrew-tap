@@ -2,8 +2,8 @@ cask "crew" do
   # version + sha256 are bumped automatically by the release workflow in
   # github.com/gustaferiksson/crew on each tagged release. The placeholders
   # below are replaced on the first `git tag v… && git push`.
-  version "0.1.106"
-  sha256 "58f38bf5301a3aa8035531609affaee736e1f3dbb7cc4ac6031574fbcf4b2369"
+  version "0.1.107"
+  sha256 "5048b73e4ddac5b5d2ea4ab11d629b0a39e394a2d598e5407dc110da809ebb1f"
 
   url "https://github.com/gustaferiksson/crew/releases/download/v#{version}/Crew-#{version}.zip"
   name "Crew"
