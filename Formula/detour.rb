@@ -1,8 +1,8 @@
 class Detour < Formula
   desc "Run the project's package manager whatever you type"
   homepage "https://github.com/gustaferiksson/detour"
-  url "https://github.com/gustaferiksson/detour/archive/refs/tags/v0.0.2.tar.gz"
-  sha256 "86baf55be7dd36030f7c04a5d17c9ffbe746e0deb664c02d2b4c0bb423fc1132"
+  url "https://github.com/gustaferiksson/detour/archive/refs/tags/v0.0.3.tar.gz"
+  sha256 "98bdd68e54e493cc9008608f5c68660e95ad38c7840c39d6cd16185e75275d5c"
   license "MIT"
 
   def install
