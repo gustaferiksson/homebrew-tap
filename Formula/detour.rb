@@ -17,6 +17,6 @@ class Detour < Formula
   end
 
   test do
-    assert_match "funcstack", shell_output("#{bin}/detour init zsh")
+    assert_match "function npm", shell_output("#{bin}/detour init zsh")
   end
 end
