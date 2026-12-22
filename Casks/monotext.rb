@@ -2,8 +2,8 @@ cask "monotext" do
   # version + sha256 are bumped automatically by the release workflow in
   # github.com/gustaferiksson/monotext on each tagged release. The placeholders
   # below are replaced on the first `git tag v… && git push`.
-  version "0.3.0"
-  sha256 "97ae1f8bae678e81b0c2053a63229fffe42e7a0f9cb9d8bb346b64509ef53172"
+  version "0.3.1"
+  sha256 "477efda758fcb4667095b789bacb9a14a4a3336a02da969a9e03602eb8dae4ef"
 
   url "https://github.com/gustaferiksson/monotext/releases/download/v#{version}/MonoText-#{version}.zip"
   name "MonoText"
