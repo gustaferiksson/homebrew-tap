@@ -2,8 +2,8 @@ cask "haptic" do
   # version + sha256 are bumped automatically by the release workflow in
   # github.com/gustaferiksson/haptic on each tagged release. The placeholders
   # below are replaced on the first `git tag v… && git push`.
-  version "0.1.1"
-  sha256 "64d8dde8e538ae74ad0c8b32868b00fccfee5af1f1978dffd82176ee06550dd0"
+  version "0.1.2"
+  sha256 "f6af1c4b131213ed0857b9b33869deae98d3157d42e65e4c21254796d497807b"
 
   url "https://github.com/gustaferiksson/haptic/releases/download/v#{version}/Haptic-#{version}.zip"
   name "Haptic"
