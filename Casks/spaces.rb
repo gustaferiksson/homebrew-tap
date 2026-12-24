@@ -2,8 +2,8 @@ cask "spaces" do
   # version + sha256 are bumped automatically by the release workflow in
   # github.com/gustaferiksson/spaces on each tagged release. The placeholders
   # below are replaced on the first `git tag v… && git push`.
-  version "0.7.1"
-  sha256 "9f8a9116f643e859d3a8d138f0d8172e91f48880ec783373dc3bd39298161809"
+  version "0.7.2"
+  sha256 "99c792c46faec2f908c92f1e08ecd841e7bd736a21c2f236a3b61137cf0896c3"
 
   url "https://github.com/gustaferiksson/spaces/releases/download/v#{version}/Spaces-#{version}.zip"
   name "Spaces"
