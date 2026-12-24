@@ -99,3 +99,15 @@ brew install --cask gustaferiksson/tap/haptic
 
 The cask is updated automatically by the release workflow in the Haptic repo on
 every tagged release. Haptic also updates itself.
+
+## Tailcontrol
+
+A Control Center toggle that connects and disconnects Tailscale.
+([source](https://github.com/gustaferiksson/tailcontrol))
+
+```sh
+brew install --cask gustaferiksson/tap/tailcontrol
+```
+
+The cask is updated automatically by the release workflow in the Tailcontrol
+repo on every tagged release. Tailcontrol also updates itself.
