@@ -2,8 +2,8 @@ cask "tailcontrol" do
   # version + sha256 are bumped automatically by the release workflow in
   # github.com/gustaferiksson/tailcontrol on each tagged release. The placeholders
   # below are replaced on the first `git tag v… && git push`.
-  version "0.1.1"
-  sha256 "33d09d0cfac2846abd8af128a3d5d56dd3fbe166b06f1b886fc33e1eb49e13f5"
+  version "0.1.2"
+  sha256 "e894909d0d74452f8d024172b9ff69049de3fc340c134ddff4ddaf7abfad7ed1"
 
   url "https://github.com/gustaferiksson/tailcontrol/releases/download/v#{version}/Tailcontrol-#{version}.zip"
   name "Tailcontrol"
