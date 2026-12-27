@@ -111,3 +111,15 @@ brew install --cask gustaferiksson/tap/tailcontrol
 
 The cask is updated automatically by the release workflow in the Tailcontrol
 repo on every tagged release. Tailcontrol also updates itself.
+
+## Fleet
+
+Monitor and control your servers. The Mac version of the iPhone app, for servers
+that run the fleet agent. ([source](https://github.com/gustaferiksson/fleet))
+
+```sh
+brew install --cask gustaferiksson/tap/fleet
+```
+
+Releases are built on my Mac. `scripts/release.sh` in the Fleet repo prints the
+`brew bump-cask-pr` command that updates the cask.
