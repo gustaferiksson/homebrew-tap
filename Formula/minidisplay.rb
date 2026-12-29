@@ -1,8 +1,8 @@
 class Minidisplay < Formula
   desc "Virtual display in any resolution for headless Macs"
   homepage "https://github.com/gustaferiksson/minidisplay"
-  url "https://github.com/gustaferiksson/minidisplay/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "4ef63e23a91724f50da209c836df04c72a43ef4fab833c0b49cae775c7c25a8d"
+  url "https://github.com/gustaferiksson/minidisplay/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "3ca58529137bac756d08292442ebfc2b9c51c7ecd8ebb9237bcb9a150ff8f750"
   license "MIT"
 
   depends_on :macos
