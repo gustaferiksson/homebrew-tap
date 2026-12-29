@@ -36,8 +36,8 @@ brew install gustaferiksson/tap/minidisplay
 brew services start minidisplay
 ```
 
-Built from source. Bump `url` and `sha256` in `Formula/minidisplay.rb` by hand on
-each tagged release.
+Built from source. The formula is updated automatically by the release workflow in
+the MiniDisplay repo on every tagged release.
 
 ## Amped
 
