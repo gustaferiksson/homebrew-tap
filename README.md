@@ -26,6 +26,19 @@ brew install gustaferiksson/tap/anc
 Built from source. Bump `url` and `sha256` in `Formula/anc.rb` by hand on each
 tagged release.
 
+## MiniDisplay
+
+A virtual display in any resolution for headless Macs.
+([source](https://github.com/gustaferiksson/minidisplay))
+
+```sh
+brew install gustaferiksson/tap/minidisplay
+brew services start minidisplay
+```
+
+Built from source. Bump `url` and `sha256` in `Formula/minidisplay.rb` by hand on
+each tagged release.
+
 ## Amped
 
 A tiny native menu bar app that keeps your Mac awake — even with the lid closed.
