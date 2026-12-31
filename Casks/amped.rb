@@ -13,6 +13,7 @@ cask "amped" do
   depends_on macos: :tahoe
 
   app "Amped.app"
+  binary "#{appdir}/Amped.app/Contents/Helpers/amped"
 
   zap trash: "~/Library/Preferences/dev.gustaf.Amped.plist"
 end
