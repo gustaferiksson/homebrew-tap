@@ -26,6 +26,19 @@ brew install gustaferiksson/tap/anc
 Built from source. Bump `url` and `sha256` in `Formula/anc.rb` by hand on each
 tagged release.
 
+## Berth Server
+
+Runs Claude Code, Codex and Antigravity sessions on a headless Mac, for Berth Remote and
+Berth on your other Macs. ([source](https://github.com/gustaferiksson/berth))
+
+```sh
+brew install gustaferiksson/tap/berth-server
+berth-server setup
+```
+
+Installs the same release as the Berth cask. The formula reads its version and
+`sha256` from `Casks/berth.rb`, so there is nothing to bump.
+
 ## MiniDisplay
 
 A virtual display in any resolution for headless Macs.
