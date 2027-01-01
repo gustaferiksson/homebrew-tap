@@ -1,6 +1,6 @@
 cask "fleet" do
-  version "0.14.0"
-  sha256 "7081b77bc6bcf1c78f37f958484520c5ad7b584049fde72adc3dc36873ebb73d"
+  version "0.15.0"
+  sha256 "d66c354bec1ed69c0e4bb27f9676e090e830b94cb63e9da56bfa13f10b1d72af"
 
   url "https://github.com/gustaferiksson/fleet/releases/download/v#{version}/Fleet-#{version}.zip"
   name "Fleet"
