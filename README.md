@@ -138,6 +138,18 @@ brew install --cask gustaferiksson/tap/tailcontrol
 The cask is updated automatically by the release workflow in the Tailcontrol
 repo on every tagged release. Tailcontrol also updates itself.
 
+## Ledge
+
+A temporary shelf for files, in the notch and beside the Dock.
+([source](https://github.com/gustaferiksson/ledge))
+
+```sh
+brew install --cask gustaferiksson/tap/ledge
+```
+
+The cask is updated automatically by the release workflow in the Ledge repo on
+every tagged release. Ledge also updates itself.
+
 ## Fleet
 
 Monitor and control your servers. The Mac version of the iPhone app, for servers
