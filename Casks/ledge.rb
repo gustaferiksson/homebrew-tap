@@ -2,8 +2,8 @@ cask "ledge" do
   # version + sha256 are bumped automatically by the release workflow in
   # github.com/gustaferiksson/ledge on each tagged release. The placeholders
   # below are replaced on the first `git tag v… && git push`.
-  version "0.3.0"
-  sha256 "02c2ae9b868e91e7655942a8f9db69d0b4888f3738cd6d26aa270bc10cf65584"
+  version "0.4.0"
+  sha256 "b9b4ca3926ec5a1bbeccc577b92e8bfe49128646a7fecc3f2bb864907f87de2d"
 
   url "https://github.com/gustaferiksson/ledge/releases/download/v#{version}/Ledge-#{version}.zip"
   name "Ledge"
